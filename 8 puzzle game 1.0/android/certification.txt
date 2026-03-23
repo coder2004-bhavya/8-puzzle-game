@@ -1,0 +1,24 @@
+---------------------------------------------------
+Here are the ownership and the certification details
+of the 8 puzzle game 1.0
+---------------------------------------------------
+
+app_name - 						8 puzzle game
+app_alias - 					8puzzlegame
+app_author_name - 				My Company
+app_author_organizational - 	My Company
+app_author_organization - 		My Company
+app_author_locality - 			My Company
+app_author_state - 				Odisha
+app_author_country - 			India
+app_password - 					qwH35NRWh0Xn
+app_versionName - 				versionName "1.0"
+app_versionCode - 				100
+
+---------------------------------------------------
+The certification was created by WebIntoApp.com at
+the Thursday 19th of March 2026 06:32:37 PM
+
+https://webintoapp.com
+---------------------------------------------------
+
